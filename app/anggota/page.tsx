@@ -170,6 +170,13 @@ const anggota = [
     icon: "Briefcase",
     level: "anggota",
   },
+  {
+    nama: "Dafa",
+    jabatan: "Anggota Dana & Usaha",
+    divisi: "Sie Dana dan Usaha",
+    icon: "Briefcase",
+    level: "anggota",
+  },
 
   // Sie Humas (Public Relations)
   {
