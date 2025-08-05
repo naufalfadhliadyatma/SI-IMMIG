@@ -43,7 +43,7 @@ const trendData = [
 const dokumentasi = [
   {
     id: 1,
-    src: "/images/kebe1.jpg",
+    src: "/images/kebe2.jpg",
     deskripsi:
       "Kerja bakti membersihkan lingkungan sekitar untuk menciptakan kawasan yang bersih dan nyaman",
     tanggal: "15 Juli 2024",
@@ -51,7 +51,7 @@ const dokumentasi = [
   },
   {
     id: 2,
-    src: "/images/kebe2.jpg",
+    src: "/images/kebe5.jpg",
     deskripsi:
       "Rapat koordinasi bulanan untuk merencanakan kegiatan IMMIG kedepan",
     tanggal: "22 Juli 2024",
@@ -59,7 +59,7 @@ const dokumentasi = [
   },
   {
     id: 3,
-    src: "/images/kebe3.jpg",
+    src: "/images/kebe6.jpg",
     deskripsi:
       "Kegiatan sosial IMMIG bersama warga dalam rangka mempererat silaturahmi",
     tanggal: "30 Juli 2024",
@@ -67,7 +67,7 @@ const dokumentasi = [
   },
   {
     id: 4,
-    src: "/images/kebe4.jpg",
+    src: "/images/kebe7.jpg",
     deskripsi:
       "Workshop pengembangan diri dan keterampilan untuk anggota IMMIG",
     tanggal: "5 Agustus 2024",
